@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+# NOTE: logs/ is intentionally NOT ignored — the task requires submitting
+# sample log files from a MARKET and a LIMIT order run.
